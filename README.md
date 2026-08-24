@@ -1,7 +1,5 @@
 # GenAI Council Rescources
-This repository contains an introductory report on the work done by Ditlev Kræn Andersen for the GenAI Council at BSS, as well as detailed documentation on the experimentation with Voice-Mode and the conclusions drawn regarding the use of such tools in higher education.
-
-This document is a short introduction to the work I've been doing for the past year focused on the integration of GenAI at the school of business and social sciences at Aarhus Universitet. The document contains the following sections **Introduction to Voice Mode for Oral Exam Simulation**, **Introduction to Voice Mode for Thesis Defense Simulation**, **GenAI integration tools and platforms**, and finally an **Introduction to relevant literature**
+This repository contains an introductory report on the work done by Ditlev Kræn Andersen for the GenAI Council at BSS, as well as detailed documentation on the experimentation with Voice-Mode and the conclusions drawn regarding the use of such tools in higher education. Below is a short introduction to the work I've been doing for the past year focused on the integration of GenAI at the school of business and social sciences at Aarhus Universitet. The document contains the following sections **Introduction to Voice Mode for Oral Exam Simulation**, **Introduction to Voice Mode for Thesis Defense Simulation**, **GenAI integration tools and platforms**, and finally an **Introduction to relevant literature**
 
 ## Introduction to Voice Mode for Oral Exam Simulation
 
